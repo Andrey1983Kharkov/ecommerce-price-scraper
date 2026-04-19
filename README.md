@@ -8,6 +8,17 @@ The scraper is configurable via Excel and includes basic anti-bot protection tec
 
 ---
 
+## 💡 Use Case
+
+This tool can be used for:
+
+* 📈 Price monitoring
+* 🧾 Competitor analysis
+* 📊 Data collection for analytics
+* 🛒 Building price comparison tools
+
+---
+
 ## 🚀 Features
 
 * 📊 Parse multiple categories from Excel config
@@ -48,7 +59,19 @@ The scraper is controlled via an Excel file:
 
 ## 🧠 Architecture
 
-Excel config → Category pages → Product links → Product pages → Offers → CSV
+```
+Excel config
+   ↓
+Category pages
+   ↓
+Product links
+   ↓
+Product pages
+   ↓
+Offers extraction
+   ↓
+CSV output
+```
 
 ---
 
@@ -71,6 +94,19 @@ python main.py
 
 ---
 
+## 🧩 Project Structure
+
+```
+.
+├── main.py
+├── scraper.py
+├── config.xlsx
+├── requirements.txt
+└── README.md
+```
+
+---
+
 ## ⚠️ Notes
 
 * The scraper performs live requests, so execution may take time
@@ -81,7 +117,14 @@ python main.py
 
 ## 📈 Future Improvements
 
-* FastAPI integration
+* FastAPI integration (REST API)
 * Database storage (PostgreSQL)
-* Scheduling (cron / background jobs)
-* Telegram notifications
+* Task scheduling (cron / background jobs)
+* Telegram bot integration
+* Proxy support for scaling
+
+---
+
+## 👨‍💻 Author
+
+Developed as a practical backend project focused on real-world data extraction and automation.
